@@ -1,0 +1,27 @@
+.sidebar-container {
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    overflow-y: auto;
+    background-color: var(--jt-surface);
+    border-right: 1px solid var(--jt-border);
+
+    .sidebar-sections {
+        h1 {
+            font-weight: 500;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #90a1b9;
+        }
+
+        ul li.active-section {
+            background-color: var(--jt-brand-soft);
+            border-radius: 8px;
+
+            a {
+                color: #432dd7;
+            }
+        }
+    }
+}

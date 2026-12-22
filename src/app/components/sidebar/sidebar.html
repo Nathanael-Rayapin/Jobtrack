@@ -1,0 +1,20 @@
+<div class="sidebar-container flex flex-col w-[240px] p-4">
+    <img src="assets/logo.png" alt="Logo" class="mb-6">
+    <div class="sidebar-sections flex flex-col flex-1">
+        <h1 class="mb-3">Workplace</h1>
+        <ul class="flex flex-col flex-1">
+            @for(section of sectionPages; track section.label) {
+                <li class="flex items-center px-4 py-2" routerLinkActive="active-section">
+                    <a 
+                        [routerLink]="section.path" 
+                        class="flex items-center gap-x-2 text-sm"
+                        >
+                        <app-icon-svg [name]="section.icon" [size]="18" />
+                        {{ section.label }}
+                    </a>
+                </li>
+            }
+        </ul>
+        <app-user-card></app-user-card>
+    </div>
+</div>

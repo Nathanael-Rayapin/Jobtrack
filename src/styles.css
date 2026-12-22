@@ -1,0 +1,30 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import 'tailwindcss';
+
+:root {
+  /* Couleur de marque */
+  --jt-brand: #4f46e5;
+  --jt-brand-hover: #4338ca;
+  --jt-brand-soft: #eef2ff;
+  --jt-brand-ink: #3730a3;
+
+  /* Neutres */
+  --jt-background: #f7f8fa;
+  --jt-surface: #ffffff;
+  --jt-surface-muted: #f8fafc;
+  --jt-border: #e2e8f0;
+  --jt-text: #172033;
+  --jt-text-secondary: #475569;
+  --jt-text-muted: #64748b;
+
+  /* Statuts */
+  --jt-applied: #334155;
+  --jt-applied-soft: #f1f5f9;
+  --jt-interview: #3730a3;
+  --jt-interview-soft: #eef2ff;
+  --jt-offer: #047857;
+  --jt-offer-soft: #ecfdf5;
+  --jt-rejected: #be123c;
+  --jt-rejected-soft: #fff1f2;
+}
