@@ -1,0 +1,31 @@
+<div class="table-wrapper">
+    <table class="table">
+        <thead>
+            <tr>
+                @for (col of columns(); track col.headerText) {
+                    <th scope="col">{{ col.headerText }}</th>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @for (row of tableData(); track $index) {
+                <tr>
+                    @for (col of columns(); track col.headerText) {
+                        <td>
+                            @if (col.field) {
+                                @switch (col.type) {
+                                    @case ('date') {
+                                        {{ (toDateInput(row[col.field]) | date: col.dateFormat ?? 'MMM d, y') ?? '—' }}
+                                    }
+                                    @default {
+                                        {{ row[col.field] }}
+                                    }
+                                }
+                            }
+                        </td>
+                    }
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

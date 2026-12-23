@@ -1,0 +1,19 @@
+:host {
+    width: 100%;
+}
+
+.applications-container {
+    .applications-header {
+        .applications-cta button {
+            background-color: var(--jt-brand);
+            border-radius: 8px;
+            color: var(--jt-brand-soft);
+            font-weight: 500;
+            cursor: pointer;
+
+            &:hover {
+                background-color: var(--jt-brand-ink);
+            }
+        }
+    }
+}

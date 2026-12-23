@@ -1,1 +1,14 @@
-<p>applications works!</p>
+<div class="applications-container py-8 px-12">
+    <div class="applications-header flex justify-between items-end">
+        <div class="application-title">
+            <h1 class="text-3xl font-bold">Applications</h1>
+            <p class="mt-2 text-sm text-slate-500">Keep your job search organized and moving forward.</p>
+        </div>
+        <div class="applications-cta">
+            <button class="px-4 py-2" type="button">New application</button>
+        </div>
+    </div>
+    <div class="applications-body mt-8">
+        <app-table [columns]="columns" [tableData]="tableData"></app-table>
+    </div>
+</div>
